@@ -13,3 +13,9 @@
 
 #### 3. [회고](https://github.com/sumina729/TeamProject-Miniproject/wiki/회고)
 
+### Who Are We
+
+1. 이수민 (sumin)
+2. 임성열 ()
+
+
