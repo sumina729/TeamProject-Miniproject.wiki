@@ -16,6 +16,6 @@
 ### Who Are We
 
 1. [이수민](https://github.com/sumina729) (SuminLee)
-2. [임성열](https://github.com/SungyulLim) (SuminLee)
+2. [임성열](https://github.com/SungyulLim) (SungyulLim)
 
 
