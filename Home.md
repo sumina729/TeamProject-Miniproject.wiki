@@ -15,7 +15,7 @@
 
 ### Who Are We
 
-1. 이수민 (sumin)
+1. [이수민](https://github.com/sumina729)
 2. 임성열 ()
 
 
