@@ -1,4 +1,4 @@
-## 목차
+### 목차
 
 #### 0. [Home](https://github.com/sumina729/TeamProject-Miniproject/wiki)
 
